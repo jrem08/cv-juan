@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <!-- Metadatos -->
+    <meta charset="utf-8">
+    <meta name="author" content="Juan Rengifo">
+    <meta name="description" content="Portafolio de desarrollo web de Juan Rengifo - Estudiante de Ingeniería de Software">
+    <meta name="keywords" content="HTML, CSS, JavaScript, React">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- Titulo -->
+    <title>Juan Rengifo | Developer</title>
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="icono.png">
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-Zenh87qX5JnK2Jl0vWa8Ck2rdkQ2Bzep5IDxbcnCeuOxjzrPF/et3URy9Bv1WTRi" crossorigin="anonymous">
+    <!-- Iconos de Bootstrap -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.9.1/font/bootstrap-icons.css">
+    <!-- CSS -->
+    <link href="index.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500&family=Rubik+Dirt&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <!-- Barra de navegacion -->
+    <nav class="navbar navbar-expand-md navbar-light">
+      <div class="container-fluid">
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar-toggler" aria-controls="navbarTogglerDemo01" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbar-toggler">
+          <a class="navbar-brand" href="#">
+            <img src="icono.png" width="50" alt="Logo de la página web">
+          </a>
+          <ul class="navbar-nav d-flex justify-content-center align-items-center">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#sobre-mi" data-i18n="nav-about">Sobre mí</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#educacion" data-i18n="nav-education">Educación</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#conocimientos" data-i18n="nav-knowledge">Conocimientos</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#habilidades" data-i18n="nav-skills">Habilidades</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#proyectos" data-i18n="nav-projects">Proyectos</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#testimonios" data-i18n="nav-certifications">Certificaciones</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contacto" data-i18n="nav-contact">Contacto</a>
+            </li>
+            <li class="nav-item dropdown ms-3">
+              <a class="nav-link dropdown-toggle" href="#" id="languageDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                <i class="bi bi-globe"></i> <span id="current-lang">ES</span>
+              </a>
+              <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="languageDropdown">
+                <li><a class="dropdown-item lang-btn active" href="#" data-lang="es">🇪🇸 Español</a></li>
+                <li><a class="dropdown-item lang-btn" href="#" data-lang="en">🇬🇧 English</a></li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Seccion Hero -->
+    <section class="hero align-items-stretch">
+      <div class="hero-principal d-flex flex-column justify-content-center align-items-center">
+        <img class="hero-imagen-desarrollador rounded-circle" src="IMG_1538.jpeg" alt="Foto de Juan Rengifo">
+        <h1>Juan Rengifo</h1>
+        <h2 data-i18n="hero-subtitle">Ingeniero de Desarrollo</h2>
+        <a href="https://drive.google.com/file/d/1P4EZaP84xUUhzx-MJePYeS23_0BXymBf/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="btn-descargar-cv" download>
+          <button type="button" class="btn btn-primary btn-lg mt-3">
+            <i class="bi bi-download"></i> <span data-i18n="hero-download-cv">Descargar CV</span>
+          </button>
+        </a>
+      </div>
+      <div class="hero-inferior">
+        <img class="hero-inferior-imagen img-fluid" src="hero-inferior.svg" alt="Monitor, laptop y logos de HTML, CSS, JavaScript y React.">
+      </div>
+    </section>
+
+    <!-- Sobre mi -->
+    <section id="sobre-mi" class="sobre-mi seccion-oscura">
+      <div class="contenedor">
+        <h2 class="seccion-titulo" data-i18n="about-title">Sobre Mí</h2>
+        <p class="seccion-texto" data-i18n="about-text">Como estudiante de Ingeniería de Desarrollo de Software y apasionado por la tecnología, cuento con formación en el desarrollo de aplicaciones web modernas, abarcando tanto el front-end como el back-end. Esta área me ha permitido desarrollar una mentalidad analítica, habilidades para la resolución de problemas y una visión de procesos organizacionales. Además tengo un fuerte interés por el desarrollo de aplicaciones móviles, así como el QA Testing, áreas que complementan mi perfil al permitir crear productos atractivos y funcionales. Me caracterizo por ser una persona proactiva, con una sólida capacidad de adaptabilidad y aprendizaje continuo. </p>
+      </div>
+    </section>
+
+    <!-- Educacion -->
+    <section id="educacion" class="educacion seccion-clara">
+      <div class="container text-center">
+        <h2 class="seccion-titulo texto-negro" data-i18n="education-title">Educación</h2>
+        <div class="row">
+          <div class="col-12">
+            <div class="educacion-item">
+              <i class="bi bi-mortarboard-fill"></i>
+              <h3 class="educacion-titulo" data-i18n="education-degree-1">Técnico profesional en Programación de Software</h3>
+              <p class="educacion-institucion" data-i18n="education-university-1">CIAF Educación Superior</p>
+              <p class="educacion-fecha" data-i18n="education-date-1">2023-2025</p>
+            </div>
+            <div class="educacion-item">
+              <i class="bi bi-book-fill"></i>
+              <h3 class="educacion-titulo" data-i18n="education-degree-2">Tecnólogo en Desarrollo de Software</h3>
+              <p class="educacion-institucion" data-i18n="education-university-2">CIAF Educación Superior</p>
+              <p class="educacion-fecha" data-i18n="education-date-2">2025-2026</p>
+            </div>
+             <div class="educacion-item">
+              <i class="bi bi-mortarboard-fill"></i>
+              <h3 class="educacion-titulo" data-i18n="education-degree-3">Bachiller Académico</h3>
+              <p class="educacion-institucion" data-i18n="education-university-3">Instituto Pedagógico Harvard</p>
+              <p class="educacion-fecha" data-i18n="education-date-3">2021</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Conocimientos -->
+    <section id="servicios" class="experiencia seccion-oscura">
+      <div class="container text-center">
+        <h2 class="seccion-titulo texto-blanco" data-i18n="services-title">Conocimientos</h2>
+        <div class="row">
+          <!-- Desarrollo Web -->
+          <div class="columna col-12 col-md-4">
+            <i class="bi bi-code-slash"></i>
+            <p class="experiencia-titulo" data-i18n="services-web-title">Desarrollo Web</p>
+            <p data-i18n="services-web-desc">Creación de aplicaciones web modernas y responsivas, desarrollo de interfaces de usuario interactivas y experiencias de usuario optimizadas.</p>
+            <div class="badges-contenedor">
+              <span class="badge text-bg-primary">Páginas web</span>
+              <span class="badge text-bg-primary">Sitios web</span>
+              <span class="badge text-bg-primary">Diseño</span>
+               <span class="badge text-bg-primary">Marketing</span>
+               <span class="badge text-bg-primary">Publicidad</span>
+            </div>
+          </div>
+          <!-- Bases de Datos -->
+          <div class="columna col-12 col-md-4">
+            <i class="bi bi-laptop"></i>
+            <p class="experiencia-titulo" data-i18n="services-db-title">Bases de Datos</p>
+            <p data-i18n="services-db-desc">Diseño e implementación de bases de datos relacionales. Optimización de consultas y gestión de datos para aplicaciones escalables y de alto rendimiento.</p>
+            <div class="badges-contenedor">
+              <span class="badge text-bg-primary">MySQL</span>
+              <span class="badge text-bg-primary">Modelado</span>
+              <span class="badge text-bg-primary">Optimización</span>
+              <span class="badge text-bg-primary">Estructurado</span>
+            </div>
+          </div>
+          <!-- Ingeniería de Software -->
+          <div class="columna col-12 col-md-4">
+            <i class="bi bi-diagram-3"></i>
+            <p class="experiencia-titulo" data-i18n="services-eng-title">Ingeniería de Software</p>
+            <p data-i18n="services-eng-desc">Aplicación de metodologías ágiles, diseño de arquitecturas de software, documentación, gestión de proyectos y buenas prácticas de desarrollo. Análisis y diseño de sistemas.</p>
+            <div class="badges-contenedor">
+              <span class="badge text-bg-primary">Scrum</span>
+              <span class="badge text-bg-primary">UML</span>
+              <span class="badge text-bg-primary">Arquitectura</span>
+              <span class="badge text-bg-primary">Documentación</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Habilidades -->
+    <section id="habilidades" class="habilidades seccion-clara">
+      <div class="container">
+        <h2 class="seccion-titulo text-center" data-i18n="skills-title">Habilidades</h2>
+        <div class="row">
+          <!-- Habilidades Tecnicas -->
+          <div class="col-12 col-md-6">
+            <h3 class="habilidades-subtitulo" data-i18n="skills-technical">Técnicas</h3>
+            <div class="habilidades-contenedor">
+              <div class="habilidad-item">
+                <img src="https://www.vectorlogo.zone/logos/javascript/javascript-icon.svg" width="40" alt="JavaScript" class="habilidad-icono">
+                <span class="habilidad-nombre">JavaScript</span>
+              </div>
+              <div class="habilidad-item">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" alt="React" class="habilidad-icono">
+                <span class="habilidad-nombre">React</span>
+              </div>
+              <div class="habilidad-item">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt="GitHub" class="habilidad-icono">
+                <span class="habilidad-nombre">GitHub</span>
+              </div>
+              <div class="habilidad-item">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" alt="HTML" class="habilidad-icono">
+                <span class="habilidad-nombre">HTML</span>
+              </div>
+              <div class="habilidad-item">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" alt="Postman" class="habilidad-icono">
+                <span class="habilidad-nombre">Postman</span>
+              </div>
+              <div class="habilidad-item">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git" class="habilidad-icono">
+                <span class="habilidad-nombre">Git</span>
+              </div>
+              <div class="habilidad-item">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" alt="Node.js" class="habilidad-icono">
+                <span class="habilidad-nombre">Node Js</span>
+              </div>
+              <div class="habilidad-item">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/express/express-original.svg" alt="Express" class="habilidad-icono">
+                <span class="habilidad-nombre">Express</span>
+              </div>
+              <div class="habilidad-item">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" alt="Bootstrap" class="habilidad-icono">
+                <span class="habilidad-nombre">Bootstrap</span>
+              </div>
+              <div class="habilidad-item">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="MySQL" class="habilidad-icono">
+                <span class="habilidad-nombre">MySQL</span>
+              </div>
+              <div class="habilidad-item">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" alt="Vscode" class="habilidad-icono">
+                <span class="habilidad-nombre">Vscode</span>
+              </div>
+              <div class="habilidad-item">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" class="habilidad-icono">
+                <span class="habilidad-nombre">Python</span>
+              </div>
+              <div class="habilidad-item">
+                <i class="bi bi-code-slash habilidad-icono-icon"></i>
+                <span class="habilidad-nombre">REST API</span>
+              </div>
+            </div>
+          </div>
+          <!-- Habilidades Blandas -->
+          <div class="col-12 col-md-6">
+            <h3 class="habilidades-subtitulo" data-i18n="skills-soft">Blandas</h3>
+            <div class="habilidades-blandas">
+              <div class="habilidad-blanda-item">
+                <i class="bi bi-people-fill"></i>
+                <span data-i18n="soft-teamwork">Trabajo en Equipo</span>
+              </div>
+              <div class="habilidad-blanda-item">
+                <i class="bi bi-chat-dots-fill"></i>
+                <span data-i18n="soft-communication">Comunicación Efectiva</span>
+              </div>
+              <div class="habilidad-blanda-item">
+                <i class="bi bi-lightbulb-fill"></i>
+                <span data-i18n="soft-problem-solving">Resolución de Problemas</span>
+              </div>
+              <div class="habilidad-blanda-item">
+                <i class="bi bi-clock-history"></i>
+                <span data-i18n="soft-time-management">Gestión del Tiempo</span>
+              </div>
+              <div class="habilidad-blanda-item">
+                <i class="bi bi-book-fill"></i>
+                <span data-i18n="soft-continuous-learning">Aprendizaje Continuo</span>
+              </div>
+              <div class="habilidad-blanda-item">
+                <i class="bi bi-arrow-repeat"></i>
+                <span data-i18n="soft-adaptability">Adaptabilidad</span>
+              </div>
+              <div class="habilidad-blanda-item">
+                <i class="bi bi-diagram-3-fill"></i>
+                <span data-i18n="soft-critical-thinking">Pensamiento Crítico</span>
+              </div>
+              <div class="habilidad-blanda-item">
+                <i class="bi bi-heart-fill"></i>
+                <span data-i18n="soft-leadership">Liderazgo</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Proyectos -->
+    <section id="proyectos" class="proyectos-recientes seccion-oscura d-flex flex-column">
+      <h2 class="seccion-titulo texto-blanco" data-i18n="projects-title">Proyectos</h2>
+      <h3 class="seccion-descripcion" data-i18n="projects-subtitle">Estos son algunos proyectos que he creado recientemente...</h3>
+      <!-- Galeria de Proyectos -->
+      <div class="container text-center proyectos-contenedor">
+        <div class="row">
+          <!-- Proyecto 1 -->
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="proyecto">
+              <img src="proyecto1.png" alt="Proyecto 1">
+              <div class="overlay">
+                <p><span data-i18n="project-1">Netflix</span> Clone</p>
+                <div class="iconos-contenedor">
+                  <a href="https://github.com/jrem08/Clone-pages" target="_blank" rel="noopener noreferrer">
+                    <i class="bi bi-github"></i>
+                  </a>
+                  <a href="https://jrem08.github.io/Clone-pages/" target="_blank" rel="noopener noreferrer">
+                    <i class="bi bi-laptop"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Proyecto 2 -->
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="proyecto">
+              <img src="proyecto2.png" alt="Proyecto 1">
+              <div class="overlay">
+                <p><span data-i18n="project-2">Poke</span> API</p>
+                <div class="iconos-contenedor">
+                  <a href="https://github.com/jrem08/Poke-API" target="_blank" rel="noopener noreferrer">
+                    <i class="bi bi-github"></i>
+                  </a>
+                  <a href="https://jrem08.github.io/Poke-API/" target="_blank" rel="noopener noreferrer">
+                    <i class="bi bi-laptop"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Proyecto 3 -->
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="proyecto">
+              <img src="proyecto3.png" alt="Proyecto 1">
+              <div class="overlay">
+                <p><span data-i18n="project-3">Buscador</span> Países</p>
+                <div class="iconos-contenedor">
+                  <a href="https://github.com/jrem08/Parcial-paises" target="_blank" rel="noopener noreferrer">
+                    <i class="bi bi-github"></i>
+                  </a>
+                  <a href="https://jolly-nougat-fcd70f.netlify.app/" target="_blank" rel="noopener noreferrer">
+                    <i class="bi bi-laptop"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Proyecto 4 -->
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="proyecto">
+              <img src="imagenes/proyecto4.png" alt="Proyecto 1">
+              <div class="overlay">
+                <p><span data-i18n="project-4">ToDo</span> App</p>
+                <div class="iconos-contenedor">
+                  <a href="https://github.com/" target="_blank" rel="noopener noreferrer">
+                    <i class="bi bi-github"></i>
+                  </a>
+                  <a href="https://www.freecodecamp.org/espanol/" target="_blank" rel="noopener noreferrer">
+                    <i class="bi bi-laptop"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Proyecto 5 -->
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="proyecto">
+              <img src="imagenes/proyecto5.png" alt="Proyecto 1">
+              <div class="overlay">
+                <p><span data-i18n="project-5">Proyecto</span> 5</p>
+                <div class="iconos-contenedor">
+                  <a href="https://github.com/" target="_blank" rel="noopener noreferrer">
+                    <i class="bi bi-github"></i>
+                  </a>
+                  <a href="https://www.freecodecamp.org/espanol/" target="_blank" rel="noopener noreferrer">
+                    <i class="bi bi-laptop"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Proyecto 6 -->
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="proyecto">
+              <img src="imagenes/proyecto6.png" alt="Proyecto 1">
+              <div class="overlay">
+                <p><span data-i18n="project-6">Proyecto</span> 6</p>
+                <div class="iconos-contenedor">
+                  <a href="https://github.com/" target="_blank" rel="noopener noreferrer">
+                    <i class="bi bi-github"></i>
+                  </a>
+                  <a href="https://www.freecodecamp.org/espanol/" target="_blank" rel="noopener noreferrer">
+                    <i class="bi bi-laptop"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <a href="https://github.com/jrem08" target="_blank" rel="noopener noreferrer">
+        <button type="button" class="btn btn-info">
+          <span data-i18n="projects-more">Ver más proyectos</span>
+          <i class="bi bi-arrow-right-circle-fill"></i>
+        </button>
+      </a>
+    </section>
+
+    <!-- Certificaciones -->
+    <section id="testimonios" class="testimonios seccion-clara">
+      <h2 class="seccion-titulo texto-negro" data-i18n="certifications-title">Certificaciones</h2>
+      
+      <!-- Carrusel -->
+      <div id="testimonios-carrusel" class="carousel carousel-dark slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+          <!-- Certificación 1: Meta Front-end -->
+          <div class="carousel-item active">
+            <div class="container">
+              <i class="bi bi-trophy-fill testimonio-icono"></i>
+              <p class="testimonio-texto" data-i18n="cert-1-text">Introducción al Desarrollo de front-end.</p>
+              <div class="testimonio-info">
+                <p class="cliente" data-i18n="cert-1-title">Desarrollo front-end</p>
+                <p class="cargo" data-i18n="cert-1-platform">Meta</p>
+              </div>
+              <a href="https://www.coursera.org/account/accomplishments/verify/AOD36MP82O6C?trk=public_profile_see-credential" target="_blank" rel="noopener noreferrer" class="btn btn-primary mt-3" data-i18n="cert-view-btn">
+                <i class="bi bi-eye-fill"></i> Ver Certificación
+              </a>
+            </div>
+          </div>
+          <!-- Certificación 2: UC Resolver Problemas -->
+          <div class="carousel-item">
+            <div class="container">
+              <i class="bi bi-award-fill testimonio-icono"></i>
+              <p class="testimonio-texto" data-i18n="cert-2-text">Cómo resolver problemas y tomar decisiones con eficacia</p>
+              <div class="testimonio-info">
+                <p class="cliente" data-i18n="cert-2-title">Resolución de Problemas</p>
+                <p class="cargo" data-i18n="cert-2-platform">University of California</p>
+              </div>
+              <a href="https://www.coursera.org/account/accomplishments/verify/VDWHOAGYGLL2?trk=public_profile_see-credential" target="_blank" rel="noopener noreferrer" class="btn btn-primary mt-3" data-i18n="cert-view-btn">
+                <i class="bi bi-eye-fill"></i> Ver Certificación
+              </a>
+            </div>
+          </div>
+          <!-- Certificación 3: Técnico Profesional en Programación -->
+          <div class="carousel-item">
+            <div class="container">
+              <i class="bi bi-patch-check-fill testimonio-icono"></i>
+              <p class="testimonio-texto" data-i18n="cert-3-text"> Técnico Profesional en Programación de Software</p>
+              <div class="testimonio-info">
+                <p class="cliente" data-i18n="cert-3-title">Técnico Profesional en Programación de Software</p>
+                <p class="cargo" data-i18n="cert-3-platform">CIAF Educación superior</p>
+              </div>
+              <a href="https://www.acreditta.com/credential/d0308150-59a0-4751-b3b9-e12c065d2361?utm_source=linkedin_profile&resource_type=badge&resource=d0308150-59a0-4751-b3b9-e12c065d2361&trk=public_profile_see-credential" target="_blank" rel="noopener noreferrer" class="btn btn-primary mt-3" data-i18n="cert-view-btn">
+                <i class="bi bi-eye-fill"></i> Ver Certificación
+              </a>
+            </div>
+          </div>
+          <!-- Certificación 4: Bases de Datos Oracle -->
+          <div class="carousel-item">
+            <div class="container">
+              <i class="bi bi-award-fill testimonio-icono"></i>
+              <p class="testimonio-texto" data-i18n="cert-4-text">SEMINARIO EN MANEJO DE BASE DE DATOS ORACLE Y PL-SQL</p>
+              <div class="testimonio-info">
+                <p class="cliente" data-i18n="cert-4-title">Seminario de grado</p>
+                <p class="cargo" data-i18n="cert-4-platform">CIAF Educación superior</p>
+              </div>
+              <a href="https://ciaf.digital/files/certificados/2025-10-30-JUAN%20DAVID%20RENGIFO%20MEDRANDA.pdf?trk=public_profile_see-credential" target="_blank" rel="noopener noreferrer" class="btn btn-primary mt-3" data-i18n="cert-view-btn">
+                <i class="bi bi-eye-fill"></i> Ver Certificación
+              </a>
+            </div>
+          </div>
+          <!-- Certificación 5: Simulador Práctico Platzi -->
+          <div class="carousel-item">
+            <div class="container">
+              <i class="bi bi-laptop-fill testimonio-icono"></i>
+              <p class="testimonio-texto" data-i18n="cert-5-text">Simulador práctico en WhatsApp</p>
+              <div class="testimonio-info">
+                <p class="cliente" data-i18n="cert-5-title">Ciberseguridad</p>
+                <p class="cargo" data-i18n="cert-5-platform">Platzi</p>
+              </div>
+              <a href="https://platzi.com/jd.rengifo08/curso/9508-course/diploma-og/og.jpeg?trk=public_profile_see-credential" target="_blank" rel="noopener noreferrer" class="btn btn-primary mt-3" data-i18n="cert-view-btn">
+                <i class="bi bi-eye-fill"></i> Ver Certificación
+              </a>
+            </div>
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#testimonios-carrusel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden" data-i18n="carousel-prev">Anterior</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#testimonios-carrusel" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden" data-i18n="carousel-next">Siguiente</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="contacto seccion-oscura">
+      <div class="container">
+        <div class="container text-center rectangulo d-flex justify-content-evenly">
+          <div class="row">
+            <div class="col-12 col-md-4 seccion-titulo" data-i18n="contact-title">
+              ¡Hablemos!
+            </div>
+            <div class="col-12 col-md-4 descripcion" data-i18n="contact-description">
+              Contáctame para iniciar tu proyecto tecnologíco y haré que tu visión se vuelva realidad.
+            </div>
+            <div class="col-12 col-md-4">
+              <a href="mailto:medrandajuan843@gmail.com">
+                <button type="button">  
+                  <span data-i18n="contact-button">Contacto</span>
+                  <i class="bi bi-envelope-check-fill"></i>
+                </button>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+    <!-- Pie de pagina (footer) -->
+    <footer class="seccion-oscura d-flex flex-column align-items-center justify-content-center"> 
+      <img class="footer-logo" src="icono-blanco.svg" alt="Logo del portafolio">
+      <p class="footer-texto text-center" data-i18n-html="footer-text">Aprendo y creo todos los días.<br>Creemos un proyecto juntos.</p>
+      <div class="iconos-redes-sociales d-flex flex-wrap align-items-center justify-content-center">
+        <a href="https://github.com/jrem08" target="_blank" rel="noopener noreferrer">
+          <i class="bi bi-github"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/juan-david-r-42a5b4381?" target="_blank" rel="noopener noreferrer">
+          <i class="bi bi-linkedin"></i>
+        </a>
+        <a href="mailto:medrandajuan843@gmail.com" target="_blank" rel="noopener noreferrer">
+          <i class="bi bi-envelope"></i>
+        </a>
+      </div>
+      <div class="derechos-de-autor" data-i18n="footer-copyright">2025 | Todos los derechos reservados. </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-OERcA2EqjJCMA+/3y+gxIOqMEjwtxJY7qPCqsdltbNJuaOe923+mo//f6V8Qbsw3" crossorigin="anonymous"></script>
+    <script src="translation.js?v=1.3"></script>
+  </body>
+</html>

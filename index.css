@@ -1,0 +1,838 @@
+/* Barra de navegacion */
+
+.navbar {
+  padding: 2rem;
+  background-color: #f5f6f7;
+}
+
+.navbar-collapse {
+  align-items: center;
+  justify-content: space-between;  
+}
+
+/* Botón de cambio de idioma */
+.navbar .dropdown-toggle {
+  color: #1b1b32;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.navbar .dropdown-toggle:hover {
+  color: #7ade30;
+}
+
+.navbar .dropdown-menu {
+  border: none;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.navbar .dropdown-item {
+  padding: 10px 20px;
+  transition: all 0.2s ease;
+}
+
+.navbar .dropdown-item:hover {
+  background-color: #f5f6f7;
+  color: #1b1b32;
+}
+
+.navbar .dropdown-item.active {
+  background-color: #7ade30;
+  color: white;
+  font-weight: 600;
+}
+
+.navbar .dropdown-item.active:hover {
+  background-color: #6acd28;
+  color: white;
+}
+
+#current-lang {
+  font-weight: 600;
+  margin-left: 5px;
+}
+
+/* Estilos generales */
+
+section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+h1 {
+  font-size: 2.5rem;
+  font-family: 'Rubik Dirt', cursive;
+}
+
+.seccion-oscura {
+  color: white;
+  background-color: #1b1b32;
+}
+
+.seccion-clara {
+  color: black;
+  background-color: white;
+}
+
+.seccion-titulo {
+  font-size: 2rem;
+  padding: 15px 0;
+  font-family: 'Rubik Dirt', cursive;
+}
+
+.seccion-descripcion {
+  font-size: 1.2rem;
+}
+
+/* Descripción en sección clara (fondo blanco) */
+.seccion-clara .seccion-descripcion {
+  color: #584e4e;
+}
+
+/* Descripción en sección oscura (fondo azul) */
+.seccion-oscura .seccion-descripcion {
+  color: #d0d0d0;
+}
+
+.seccion-texto {
+  font-size: 1.2rem;
+}
+
+.btn-info {
+  font-size: 1.1rem;
+  margin: 20px;
+}
+
+.texto-negro {
+  color: black;
+}
+
+.texto-blanco {
+  color: white;
+}
+
+/* Seccion Hero */
+
+.hero {
+  background-color: #f5f6f7;
+  min-height: 450px;
+  text-align: center;
+}
+
+.hero-principal {
+  padding: 3rem;
+}
+
+.hero-imagen-desarrollador {
+  width: 200px;
+  height: 200px;
+  margin: 20px;
+}
+
+.hero-principal h2 {
+  font-size: 1.5rem;
+  color: #615151;
+}
+
+.btn-descargar-cv {
+  text-decoration: none;
+}
+
+.btn-descargar-cv button {
+  transition: all 0.3s ease;
+}
+
+.btn-descargar-cv button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* Sobre mi */
+
+.sobre-mi {
+  min-height: 400px;
+  padding: 40px 20px;
+}
+
+.sobre-mi .contenedor {
+  max-width: 800px;
+  text-align: center;
+}
+
+/* Educacion */
+
+.educacion {
+  padding: 40px 20px;
+}
+
+.educacion-item {
+  padding: 30px;
+  background-color: #f8f9fa;
+  border-radius: 10px;
+  margin: 20px 0;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.educacion-item i {
+  font-size: 3rem;
+  color: #7ade30;
+  margin-bottom: 20px;
+}
+
+.educacion-titulo {
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin: 15px 0;
+  color: #1b1b32;
+}
+
+.educacion-institucion {
+  font-size: 1.3rem;
+  color: #615151;
+  font-weight: 600;
+  margin: 10px 0;
+}
+
+.educacion-fecha {
+  font-size: 1rem;
+  color: #7ade30;
+  font-weight: 600;
+  margin: 10px 0;
+}
+
+.educacion-descripcion {
+  font-size: 1.1rem;
+  color: #584e4e;
+  margin-top: 15px;
+  line-height: 1.6;
+}
+
+/* Experiencia / Servicios */
+
+.experiencia {
+  padding: 40px 40px 60px 40px;
+}
+
+.experiencia .columna {
+  padding: 20px;
+  border: 2px solid #8080804d;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+  transition: all 0.2s ease-in;
+}
+
+/* Columnas en sección clara (fondo blanco) */
+.seccion-clara .experiencia .columna {
+  color: #1b1b32;
+}
+
+/* Columnas en sección oscura (fondo azul) */
+.seccion-oscura .experiencia .columna {
+  color: white;
+}
+
+/* Hover en sección clara (fondo blanco) */
+.seccion-clara .experiencia .columna:hover {
+  color: white;
+  background-color: #1b1b32;
+}
+
+/* Hover en sección oscura (fondo azul) */
+.seccion-oscura .experiencia .columna:hover {
+  color: #1b1b32;
+  background-color: white;
+}
+
+.experiencia i {
+  font-size: 2.5rem;
+  color: #7ade30;
+  padding: 8px 19px;
+  border-radius: 50%;
+}
+
+/* Iconos experiencia en sección oscura (fondo azul) */
+.seccion-oscura .experiencia i {
+  background-color: #0a0a23;
+}
+
+/* Iconos experiencia en sección clara (fondo blanco) */
+.seccion-clara .experiencia i {
+  background-color: #f0f0f0;
+}
+
+.experiencia-titulo {
+  font-size: 25px;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+/* Títulos experiencia en sección clara (fondo blanco) */
+.seccion-clara .experiencia-titulo {
+  color: #1b1b32;
+}
+
+/* Títulos experiencia en sección oscura (fondo azul) */
+.seccion-oscura .experiencia-titulo {
+  color: white;
+}
+
+.badges-contenedor {
+  font-size: 20px;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.badge {
+  margin: 5px;
+}
+
+/* Proyectos */
+
+.proyectos-recientes {
+  padding: 40px;
+}
+
+.proyectos-recientes img {
+  height: 100%;
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  display: block;
+  transition: all 0.2s ease;
+}
+
+.proyectos-contenedor {
+  padding-top: 60px;
+  margin-bottom: 40px;
+}
+
+.overlay {
+  transition: all 0.2s ease;
+  opacity: 0;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+
+.overlay p {
+  font-size: 25px;
+  font-weight: bold;
+  margin-bottom: 0;
+}
+
+/* Texto overlay en sección clara (fondo blanco) */
+.seccion-clara .overlay p {
+  color: black;
+}
+
+/* Texto overlay en sección oscura (fondo azul) */
+.seccion-oscura .overlay p {
+  color: white;
+}
+
+.proyecto {
+  position: relative;
+}
+
+.proyecto:hover img {
+  opacity: 0.2;
+}
+
+.proyecto:hover .overlay {
+  opacity: 1;
+}
+
+.overlay .iconos-contenedor {
+  display: flex;
+}
+
+.overlay i {
+  font-size: 60px;
+  margin: 10px;
+}
+
+/* Iconos overlay en sección clara (fondo blanco) */
+.seccion-clara .overlay i {
+  color: black;
+}
+
+/* Iconos overlay en sección oscura (fondo azul) */
+.seccion-oscura .overlay i {
+  color: white;
+}
+
+/* Articulos */
+
+.articulos {
+  min-height: 500px;
+  padding: 30px;
+}
+
+.articulos .card {
+  width: 80%;
+  max-width: 600px;
+  margin: 20px;
+}
+
+.articulos .card-header {
+  font-weight: bold;
+}
+
+/* Testimonios */
+
+.testimonios {
+  padding: 40px 40px 80px 40px;
+}
+
+.testimonios .carousel {
+  max-width: 800px;
+}
+
+.carousel-item {
+  height: 500px;
+}
+
+.carousel-item .container {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.testimonio-imagen {
+  height: 150px;
+  width: 150px;
+  margin: 10px 10px 20px 10px;
+}
+
+.testimonio-texto {
+  max-width: 70%;
+  font-size: 20px;
+  text-align: center;
+  font-family: 'Share Tech Mono', monospace;
+}
+
+.testimonio-info {
+  font-weight: bold;
+  text-align: center;
+}
+
+.testimonio-info p {
+  margin-bottom: 0;
+}
+
+.testimonio-footer .cliente {
+  font-size: 1.2rem;
+}
+
+.testimonio-info .cargo {
+  font-size: 0.9rem;
+  color: #656060;
+}
+
+.testimonio-icono {
+  font-size: 4rem;
+  color: #7ade30;
+  margin-bottom: 20px;
+}
+
+.testimonio-info .btn {
+  margin-top: 15px;
+  padding: 10px 25px;
+  font-weight: 600;
+  border-radius: 25px;
+  transition: all 0.3s ease;
+}
+
+.testimonio-info .btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.testimonio-info .btn i {
+  margin-right: 8px;
+}
+
+/* Habilidades */
+
+.habilidades {
+  padding: 40px 20px;
+  min-height: 500px;
+}
+
+.habilidades-subtitulo {
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+/* Habilidades con fondo blanco */
+.seccion-clara .habilidades-subtitulo {
+  color: #1b1b32;
+}
+
+/* Habilidades con fondo oscuro */
+.seccion-oscura .habilidades-subtitulo {
+  color: white;
+}
+
+.habilidades-contenedor {
+  margin-bottom: 30px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 20px;
+}
+
+.habilidad-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+/* Habilidades con fondo blanco */
+.seccion-clara .habilidad-item {
+  background-color: rgba(27, 27, 50, 0.05);
+}
+
+/* Habilidades con fondo oscuro */
+.seccion-oscura .habilidad-item {
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+.habilidad-item:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  transform: translateY(-3px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.habilidad-icono {
+  width: 40px;
+  height: 40px;
+  min-width: 40px;
+  min-height: 40px;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+  flex-shrink: 0;
+  display: block;
+  background: transparent;
+}
+
+/* Asegurar que los SVG se rendericen correctamente */
+.habilidad-icono[src$=".svg"] {
+  width: 40px !important;
+  height: 40px !important;
+}
+
+/* Mostrar todos los SVG de .habilidad-icono en su color original */
+.habilidad-icono[src$=".svg"] {
+  filter: none !important;
+}
+
+/* Si un icono debe conservar su color original, añadir la clase `colorido` en el elemento */
+.habilidad-icono.colorido {
+  /* sigue funcionando como excepción por compatibilidad */
+  filter: none !important;
+}
+
+/* Mostrar iconos en color sólo dentro de la sección de habilidades */
+/* Nota: los iconos en la sección de habilidades heredan ya filter:none por la regla anterior */
+
+.habilidad-icono-icon {
+  font-size: 2rem;
+  transition: transform 0.3s ease;
+}
+
+/* Iconos en sección clara (fondo blanco) */
+.seccion-clara .habilidad-icono-icon {
+  color: #1b1b32;
+}
+
+/* Iconos en sección oscura (fondo azul) */
+.seccion-oscura .habilidad-icono-icon {
+  color: white;
+}
+
+.habilidad-item:hover .habilidad-icono,
+.habilidad-item:hover .habilidad-icono-icon {
+  transform: scale(1.15);
+}
+
+.habilidad-nombre {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin: 0;
+}
+
+/* Nombres en sección clara (fondo blanco) */
+.seccion-clara .habilidad-nombre {
+  color: #1b1b32;
+}
+
+/* Nombres en sección oscura (fondo azul) */
+.seccion-oscura .habilidad-nombre {
+  color: white;
+}
+
+
+.habilidades-blandas {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.habilidad-blanda-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 15px;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+/* Habilidades blandas en sección clara (fondo blanco) */
+.seccion-clara .habilidad-blanda-item {
+  background-color: rgba(27, 27, 50, 0.1);
+}
+
+/* Habilidades blandas en sección oscura (fondo azul) */
+.seccion-oscura .habilidad-blanda-item {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.seccion-clara .habilidad-blanda-item:hover {
+  background-color: rgba(27, 27, 50, 0.2);
+  transform: translateX(10px);
+}
+
+.seccion-oscura .habilidad-blanda-item:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  transform: translateX(10px);
+}
+
+.habilidad-blanda-item i {
+  font-size: 2rem;
+  color: #7ade30;
+}
+
+.habilidad-blanda-item span {
+  font-size: 1.2rem;
+  font-weight: 500;
+}
+
+/* Texto en sección clara (fondo blanco) */
+.seccion-clara .habilidad-blanda-item span {
+  color: #1b1b32;
+}
+
+/* Texto en sección oscura (fondo azul) */
+.seccion-oscura .habilidad-blanda-item span {
+  color: white;
+}
+
+/* Contacto */
+
+.contacto .container {
+  max-width: 1100px;
+  min-height: 200px;
+  padding: 20px;
+}
+
+.contacto .rectangulo {
+  margin-top: -5rem;
+  background-color: rgb(13, 110, 253);
+  border-radius: 10px;
+  box-shadow: 0px 1px 4px 1px white;
+}
+
+.contacto .row {
+  width: 100%;
+  display: flex;
+  align-items: center;
+}
+
+.contacto .descripcion {
+  color: white;
+  font-size: 1.2rem;
+}
+
+.contacto button {
+  color: white;
+  font-weight: bold;
+  background-color: transparent;
+  border: 2px solid white;
+  padding: 1.25em 2em;
+  margin: 10px;
+  border-radius: 100px;
+  transition: all 0.2s ease-in-out;
+}
+
+.contacto button:hover {
+  background-color: white;
+  color: black;
+}
+
+.contacto button i {
+  color: white;
+  font-size: 1.3rem;
+  transition: all 0.2s ease-in-out;
+}
+
+.contacto button:hover i {
+  color: black;
+}
+
+/* Pie de pagina (footer) */
+
+footer {
+  min-height: 500px;
+}
+
+.footer-logo {
+  height: 80px;
+  width: 80px;
+  margin: 10px;
+}
+
+.footer-texto {
+  font-size: 1.5rem;
+  padding: 20px;
+  margin-bottom: 30px;
+  font-family: 'Quicksand', sans-serif;
+}
+
+.iconos-redes-sociales a {
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2px;
+  margin: 10px;
+  border: 2px solid white;
+  border-radius: 50%;
+  transition: all 0.2s ease-in;
+}
+
+.iconos-redes-sociales i {
+  color: white;
+  font-size: 1.5rem;
+  transition: all 0.2s ease-in;
+}
+
+.iconos-redes-sociales a:hover {
+  background-color: white;
+  border: 2px solid rgb(13, 110, 253);
+}
+
+.iconos-redes-sociales a:hover i {
+  color: black;
+}
+
+.derechos-de-autor {
+  font-size: 15px;
+  color: #aeaeae;
+  padding: 20px;
+}
+
+/* Adaptable (Responsivo) */
+
+@media screen and (max-width: 400px) {
+  .overlay p {
+    font-size: 18px;
+  }
+
+  .overlay i {
+    font-size: 40px;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .navbar-brand {
+    display: none;
+  }
+}
+
+@media screen and (max-width: 800px) {
+  .testimonio-imagen {
+    height: 120px;
+    width: 120px;
+  }
+
+  .testimonio-texto {
+    font-size: 18px;
+  }
+}
+
+@media screen and (min-width: 700px) {
+  .hero-inferior-imagen {
+    max-width: 600px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .habilidades {
+    padding: 30px 15px;
+  }
+  
+  .habilidades-subtitulo {
+    font-size: 1.5rem;
+    margin-bottom: 25px;
+  }
+  
+  .educacion-item {
+    padding: 20px;
+  }
+  
+  .educacion-titulo {
+    font-size: 1.5rem;
+  }
+  
+  .habilidades-contenedor {
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 15px;
+  }
+  
+  .habilidad-item {
+    padding: 12px;
+    gap: 10px;
+  }
+  
+  .habilidad-icono {
+    width: 32px;
+    height: 32px;
+  }
+  
+  .habilidad-icono-icon {
+    font-size: 1.5rem;
+  }
+  
+  .habilidad-nombre {
+    font-size: 0.95rem;
+  }
+  
+  .habilidad-blanda-item {
+    padding: 12px;
+    margin-bottom: 10px;
+  }
+  
+  .habilidad-blanda-item i {
+    font-size: 1.5rem;
+  }
+  
+  .habilidad-blanda-item span {
+    font-size: 1rem;
+  }
+}
